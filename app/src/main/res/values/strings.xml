@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Crypto Shop</string>
+    <string name="app_logo">Логотип приложения</string>
+    <string name="crypto_icon">Иконка криптовалюты</string>
+    <string name="empty_history">Нет истории</string>
+
+    <!-- Добавить эти строки если их нет -->
+    <string name="buy">Купить</string>
+    <string name="sell">Продать</string>
+    <string name="my_crypto">Мои крипто</string>
+    <string name="history">История</string>
+    <string name="profile">Профиль</string>
+</resources>

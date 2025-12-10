@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/buyCryptoFragment">
+
+    <fragment
+        android:id="@+id/buyCryptoFragment"
+        android:name="com.crypto.shop.ui.fragments.BuyCryptoFragment"
+        android:label="Купить криптовалюту"
+        tools:layout="@layout/fragment_buy_crypto" />
+
+    <fragment
+        android:id="@+id/myCryptoFragment"
+        android:name="com.crypto.shop.ui.fragments.MyCryptoFragment"
+        android:label="Мои криптовалюты"
+        tools:layout="@layout/fragment_my_crypto" />
+
+    <fragment
+        android:id="@+id/transactionHistoryFragment"
+        android:name="com.crypto.shop.ui.fragments.TransactionHistoryFragment"
+        android:label="История транзакций"
+        tools:layout="@layout/fragment_transaction_history" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.crypto.shop.ui.fragments.ProfileFragment"
+        android:label="Профиль"
+        tools:layout="@layout/fragment_profile">
+    </fragment>
+
+
+</navigation>

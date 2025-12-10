@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <color name="primary">#FF2E7D32</color>
+    <color name="primary_dark">#FF1B5E20</color>
+    <color name="primary_light">#FF4CAF50</color>
+
+    <!-- Secondary colors -->
+    <color name="secondary">#FF2196F3</color>
+    <color name="secondary_dark">#FF1976D2</color>
+    <color name="secondary_light">#FF64B5F6</color>
+
+    <!-- Background colors -->
+    <color name="background">#FFFFFFFF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="error">#FFB00020</color>
+
+    <!-- Text colors -->
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="on_background">#FF000000</color>
+    <color name="on_surface">#FF000000</color>
+    <color name="on_error">#FFFFFFFF</color>
+
+    <!-- Custom colors -->
+    <color name="green">#FF4CAF50</color>
+    <color name="red">#FFF44336</color>
+    <color name="blue">#FF2196F3</color>
+    <color name="orange">#FFFF9800</color>
+    <color name="gray">#FF9E9E9E</color>
+    <color name="gray_light">#FFE0E0E0</color>
+    <color name="gray_dark">#FF424242</color>
+
+    <!-- Добавить эти цвета -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Card colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_elevation">#0D000000</color>
+
+    <!-- Divider color -->
+    <color name="divider">#1F000000</color>
+
+    <!-- Text field colors -->
+    <color name="text_field_background">#FFFAFAFA</color>
+    <color name="text_field_stroke">#FFE0E0E0</color>
+</resources>
